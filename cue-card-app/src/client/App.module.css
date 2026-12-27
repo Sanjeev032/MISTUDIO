@@ -1,0 +1,18 @@
+.page { min-height: 100dvh; display: grid; align-items: center; background: #eef1f4; color: #14213d; font: 1.05rem/1.5 "Atkinson Hyperlegible", system-ui, sans-serif; }
+.panel { padding: 8vw; max-width: 40rem; }
+.panel h1 { font: 800 clamp(2.4rem, 7vw, 4.5rem)/1 "Bricolage Grotesque", system-ui, sans-serif; }
+.strip { display: flex; margin: 0; padding: 0; border: 2px solid #14213d; border-radius: 6px; }
+.choice { position: relative; flex: 1; padding: 1rem 0; text-align: center; cursor: pointer; }
+.choice:focus-within { outline: 3px solid #2446d8; outline-offset: 3px; }
+.pick { position: absolute; inset: 0; background: #2446d8; }
+.label { position: relative; }
+.choice input:checked ~ .label { color: #fff; font-weight: 700; }
+.hidden { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.button { padding: 0.8rem 1.4rem; border: 0; border-radius: 4px; background: #2446d8; color: #fff; font: inherit; cursor: pointer; }
+.button:disabled { opacity: 0.4; cursor: default; }
+.stage { position: relative; height: 100dvh; }
+.video { width: 100%; height: 100%; object-fit: cover; transform: scaleX(-1); background: #14213d; }
+.top { position: absolute; top: 1rem; inset-inline: 0; display: grid; justify-items: center; }
+.bar { position: absolute; bottom: 1.5rem; inset-inline: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1rem; }
+.time, .urgent { padding: 0.2rem 1rem; border-radius: 4px; background: #fff; font-size: 2rem; font-variant-numeric: tabular-nums; }
+.urgent { background: #c81e37; color: #fff; }
