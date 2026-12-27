@@ -9,7 +9,6 @@
     "noUncheckedIndexedAccess": true,
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
-    "forceUniqueCasingForUnicode": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
